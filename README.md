@@ -2,21 +2,21 @@
   <a href="https://dengbiao.github.io/pipi-kids/">
     <img src="./assets/logo.png" width="240" alt="PiPi Kids" />
   </a>
-  <h1>PiPi Kids · 给孩子的纯净客厅电视桌面</h1>
+  <h1>PiPi Kids · 把客厅电视，放心交还给孩子</h1>
   <p>
-    <b>Android TV 客厅专属 · 零广告零推荐流 · 家长自备纯净片源</b>
+    <b>专为 2–8 岁家庭打造的纯净电视桌面 · 零广告 · 零算法推荐</b>
   </p>
   <p>
-    <a href="https://dengbiao.github.io/pipi-kids/"><b>🌐 访问官方网站 (GitHub Pages)</b></a> ·
+    <a href="https://dengbiao.github.io/pipi-kids/"><b>🌐 访问产品官网</b></a> ·
     <a href="https://github.com/dengbiao/pipi-kids/releases/latest"><b>⬇️ 下载电视安装包 (v1.0.30)</b></a>
   </p>
 </div>
 
 ---
 
-**PiPi Kids** 是一款专为学龄前与低龄儿童打造的纯净 Android TV 电视桌面。采用深蓝绿护眼底色（`#203B3F`）与暖金遥控焦点（`#E8C67A`），从家庭 **U 盘** 或 **百度网盘** 自动整理动画、音频与 PDF 绘本，内置 **科学分组学习计划**、**原片级英语听音识图游戏（Listen & Find）** 与 **真人暖心语音防沉迷时长管控**。
+**PiPi Kids** 是一款专为学龄前与低龄儿童打造的纯净 Android TV 电视桌面。没有充值弹窗，也不会自动滑向陌生短视频——把家里的 **U 盘** 或 **百度网盘** 变成孩子一眼看懂的动画与绘本书架，每天看几集、学几天、到点怎么温和收尾去休息，都按你们约定的节奏安静运行。
 
-## 实机界面预览（@2x Retina）
+## 日常陪伴场景预览
 
 | 儿童纯净首页 | 分组学习剧集页 |
 | :---: | :---: |
