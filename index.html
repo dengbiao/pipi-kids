@@ -3,526 +3,564 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PiPi Kids | 给孩子的纯净客厅电视桌面</title>
-  <meta name="description" content="PiPi Kids 是一款专为学龄前与低龄儿童打造的纯净 Android TV 电视桌面：U 盘与百度网盘自动成册、科学分组学习计划、原片级英语听音识图游戏、真人暖心语音防沉迷时长管控。无广告，无算法推荐。" />
-  <meta property="og:title" content="PiPi Kids | 给孩子的纯净客厅电视桌面" />
-  <meta property="og:description" content="无广告、无算法推荐流。从 U 盘与百度网盘自动整理家庭精选启蒙动画与绘本，内置分组学习计划、Listen & Find 英语小游戏与温和防沉迷管控。" />
+  <title>PiPi Kids | 把客厅电视，放心交还给孩子</title>
+  <meta name="description" content="专为 2–8 岁家庭打造的纯净电视桌面。无广告、无短视频算法推荐，从家庭 U 盘或百度网盘自动整理动画与绘本，内置分组学习计划、原片英语互动游戏与真人暖心语音休息提醒。" />
+  <meta property="og:title" content="PiPi Kids | 把客厅电视，放心交还给孩子" />
+  <meta property="og:description" content="没有弹窗广告，也不会连播陌生视频。把家庭 U 盘与百度网盘变成孩子安静探索的动画与绘本书架。" />
   <meta property="og:image" content="https://dengbiao.github.io/pipi-kids/assets/01-home-shelf.png" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="ambient-glow glow-teal" aria-hidden="true"></div>
-  <div class="ambient-glow glow-gold" aria-hidden="true"></div>
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
 
-  <!-- Sticky Header -->
+  <!-- Sticky Glass Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#" class="brand" aria-label="PiPi Kids 首页">
         <img src="./assets/logo.png" alt="PiPi Kids" class="brand-logo" />
-        <span class="version-pill" data-i18n="nav.version">v1.0.30 正式版</span>
+        <span class="version-pill" data-i18n="nav.version">v1.0.30</span>
       </a>
 
       <nav class="nav-links" aria-label="主导航">
-        <a href="#gallery" data-i18n="nav.gallery">实机画廊</a>
-        <a href="#features" data-i18n="nav.features">核心体验</a>
-        <a href="#compare" data-i18n="nav.compare">方案对比</a>
-        <a href="#install" data-i18n="nav.install">安装与激活</a>
-        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        <a href="#gallery" data-i18n="nav.gallery">场景体验</a>
+        <a href="#features" data-i18n="nav.features">核心设计</a>
+        <a href="#compare" data-i18n="nav.compare">为什么选它</a>
+        <a href="#install" data-i18n="nav.install">安装指南</a>
+        <a href="#faq" data-i18n="nav.faq">家长问答</a>
       </nav>
 
       <div class="nav-actions">
         <button id="langToggle" class="icon-pill" type="button" title="Switch Language">EN</button>
-        <button id="themeToggle" class="icon-pill" type="button" title="切换深浅色主题" aria-label="切换主题">☀️</button>
+        <button id="themeToggle" class="icon-pill theme-btn" type="button" title="切换日间/夜间阅读模式" aria-label="切换主题">
+          <svg id="iconSun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="iconMoon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
         <a href="#install" class="btn btn-sm btn-primary" data-i18n="nav.download">下载电视版</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section + Interactive Smart TV Stage -->
+    <!-- Focused Product Hero -->
     <section class="hero container">
       <div class="hero-badge">
         <span class="pulse-dot"></span>
-        <span data-i18n="hero.eyebrow">Android TV 客厅专属 · 零广告零信息流 · 家长自备纯净片源</span>
+        <span data-i18n="hero.eyebrow">专为 2–8 岁家庭打造的纯净电视桌面 · 零广告 · 零算法推荐</span>
       </div>
 
-      <h1 class="hero-title" data-i18n="hero.title">把客厅大屏，变成孩子安静探索的小小世界</h1>
+      <h1 class="hero-title" data-i18n="hero.title">把客厅电视，放心交还给孩子</h1>
       <p class="hero-subtitle" data-i18n="hero.subtitle">
-        深蓝绿护眼底色配暖金遥控焦点。从家庭 <strong>U 盘</strong> 或 <strong>百度网盘</strong> 自动整理动画、音频与 PDF 绘本，内置 <strong>分组学习计划</strong>、<strong>原片级英语听音识图游戏</strong> 与 <strong>真人暖心语音防沉迷管控</strong>——不推销课程，不喂短视频推荐流。
+        没有充值弹窗，也不会自动滑向陌生短视频。把家里的 <strong>U 盘</strong> 或 <strong>百度网盘</strong> 变成孩子一眼看懂的动画与绘本书架——每天看几集、学几天、到点怎么温和收尾去休息，都按你们约定的节奏安静运行。
       </p>
 
       <div class="hero-cta-group">
-        <a id="heroDownloadBtn" href="https://github.com/dengbiao/pipi-kids/releases/download/v1.0.30/PIPI-KIDS-1.0.30-release.apk" class="btn btn-lg btn-primary">
-          <span>⬇️</span>
-          <span data-i18n="hero.ctaDownload">下载电视安装包 (v1.0.30)</span>
+        <a href="https://github.com/dengbiao/pipi-kids/releases/download/v1.0.30/PIPI-KIDS-1.0.30-release.apk" class="btn btn-lg btn-primary">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="hero.ctaDownload">下载电视安装包</span>
+          <span class="cta-sub">v1.0.30</span>
         </a>
         <a href="#gallery" class="btn btn-lg btn-secondary">
-          <span data-i18n="hero.ctaGallery">浏览 10 张 @2x 高清截图 ↓</span>
-        </a>
-        <a href="#install" class="btn btn-lg btn-ghost">
-          <span data-i18n="hero.ctaActivate">了解安装与 8 位激活码</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <span data-i18n="hero.ctaGallery">看看孩子日常怎么用</span>
         </a>
       </div>
 
       <div class="hero-specs">
-        <span data-i18n="spec.android">兼容 Android 5.0+ 电视与盒子</span>
+        <span data-i18n="spec.tv">海信 / 小米 / 主流安卓电视通用</span>
         <span class="dot">·</span>
-        <span data-i18n="spec.remote">遥控器四向键 + OK 全程盲操</span>
+        <span data-i18n="spec.remote">不识字也能用方向键独立选片</span>
         <span class="dot">·</span>
-        <span data-i18n="spec.readonly">原视频/绘本 100% 只读零修改</span>
+        <span data-i18n="spec.safe">原视频与绘本 100% 只读保护</span>
         <span class="dot">·</span>
-        <span data-i18n="spec.offline">支持断网离线播放与语音提醒</span>
+        <span data-i18n="spec.offline">拔掉网线也能离线观看与语音提醒</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CINEMATIC 3D LIVING-ROOM THEATER GALLERY
+         (Dynamic Ambilight + 3D Neighbor Peek + Auto-Reel + Lights-Off)
+         ================================================================ -->
+    <section id="gallery" class="cinema-section">
+      <div class="cinema-projector-beam" aria-hidden="true"></div>
+      <div id="cinemaAmbilight" class="cinema-ambilight" aria-hidden="true"></div>
+
+      <div class="container cinema-header">
+        <span class="eyebrow-tag" data-i18n="gallery.eyebrow">A CALM DAY ON THE BIG SCREEN</span>
+        <h2 data-i18n="gallery.title">从选片、精学到温柔休息，一屏看懂陪伴全流程</h2>
+        <p data-i18n="gallery.desc">点击左右侧翼电视、横向滑动触控板或按 ← → 键切换日常场景；点击中央屏幕可放大查看细节。</p>
       </div>
 
-      <!-- Living-Room TV Bezel Showcase -->
-      <div class="tv-stage-wrapper">
-        <div class="tv-stage-toolbar">
-          <div class="stage-caption">
-            <span class="tv-led" aria-hidden="true"></span>
-            <span data-i18n="hero.stageLabel">客厅电视实机界面预览（点击画面可放大检视 2560×1440 原图）</span>
-          </div>
-          <div class="hero-scene-tabs" role="tablist" aria-label="快速预览场景">
-            <button class="scene-pill active" type="button" data-hero-src="./assets/01-home-shelf.png" data-lightbox-idx="0" data-i18n="hero.tab0">儿童首页</button>
-            <button class="scene-pill" type="button" data-hero-src="./assets/02-library-plan.png" data-lightbox-idx="1" data-i18n="hero.tab1">学习计划</button>
-            <button class="scene-pill" type="button" data-hero-src="./assets/03-player-episodes.png" data-lightbox-idx="2" data-i18n="hero.tab2">右侧选集</button>
-            <button class="scene-pill" type="button" data-hero-src="./assets/04-game-listen-find.png" data-lightbox-idx="3" data-i18n="hero.tab3">英语游戏</button>
-            <button class="scene-pill" type="button" data-hero-src="./assets/08-parent-time-control.png" data-lightbox-idx="7" data-i18n="hero.tab4">时长管控</button>
-          </div>
+      <!-- 7 Human-Centered Scenario Chapters -->
+      <div class="container cinema-chapters" role="tablist" aria-label="陪伴场景章节">
+        <button class="chapter-tab active" data-slide="0" type="button">
+          <span class="chapter-idx">01</span>
+          <span data-i18n="g.tab0">独立选片</span>
+        </button>
+        <button class="chapter-tab" data-slide="1" type="button">
+          <span class="chapter-idx">02</span>
+          <span data-i18n="g.tab1">分组慢学</span>
+        </button>
+        <button class="chapter-tab" data-slide="2" type="button">
+          <span class="chapter-idx">03</span>
+          <span data-i18n="g.tab2">看图选集</span>
+        </button>
+        <button class="chapter-tab" data-slide="3" type="button">
+          <span class="chapter-idx">04</span>
+          <span data-i18n="g.tab3">听音玩游戏</span>
+        </button>
+        <button class="chapter-tab" data-slide="4" type="button">
+          <span class="chapter-idx">05</span>
+          <span data-i18n="g.tab4">温柔休息</span>
+        </button>
+        <button class="chapter-tab" data-slide="5" type="button">
+          <span class="chapter-idx">06</span>
+          <span data-i18n="g.tab5">网盘同步</span>
+        </button>
+        <button class="chapter-tab" data-slide="6" type="button">
+          <span class="chapter-idx">07</span>
+          <span data-i18n="g.tab6">家长掌控</span>
+        </button>
+      </div>
+
+      <!-- 3D Perspective Widescreen TV Stage -->
+      <div id="cinemaStageWrap" class="cinema-stage-wrap">
+        <button id="cinemaPrev" class="cinema-paddle prev" type="button" aria-label="上一场景">‹</button>
+        <button id="cinemaNext" class="cinema-paddle next" type="button" aria-label="下一场景">›</button>
+
+        <div id="cinemaTrack" class="cinema-track">
+          <!-- Scene 0: Calm Child Shelf -->
+          <article class="cinema-card" data-index="0" data-pos="0" data-aura1="#e8c67a" data-aura2="#2b8a7e">
+            <div class="screen-bezel studio-bezel">
+              <div class="floating-callout left-callout">
+                <span class="callout-dot gold"></span>
+                <div>
+                  <strong data-i18n="c0.lTitle">护眼深蓝绿 + 暖金单焦点</strong>
+                  <p data-i18n="c0.lDesc">夜晚柔和灯光下不刺眼，4 岁孩子按左右键就能稳稳选片</p>
+                </div>
+              </div>
+              <img
+                src="./assets/01-home-shelf.png"
+                alt="孩子独立选片纯净首页"
+                class="cinema-studio-img zoomable"
+                data-caption="01 · 纯净儿童首页：仅展示家长放入的动画与绘本，封面右上角记录真实累计观看时长"
+              />
+              <div class="floating-callout right-callout">
+                <span class="callout-dot mint"></span>
+                <div>
+                  <strong data-i18n="c0.rTitle">续播、逛目录、玩游戏分明</strong>
+                  <p data-i18n="c0.rDesc">点封面直接续播，点「进入」选集，点手柄进入原片英语游戏</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Scene 1: Grouped Learning Plan -->
+          <article class="cinema-card" data-index="1" data-pos="1" data-aura1="#38bdf8" data-aura2="#e8c67a">
+            <div class="screen-bezel studio-bezel">
+              <div class="floating-callout left-callout">
+                <span class="callout-dot gold"></span>
+                <div>
+                  <strong data-i18n="c1.lTitle">每次只开放当前学习组</strong>
+                  <p data-i18n="c1.lDesc">避免一晚上走马观花刷完几十集，把好动画真正看熟听懂</p>
+                </div>
+              </div>
+              <img
+                src="./assets/02-library-plan.png"
+                alt="分组学习计划与剧集列表"
+                class="cinema-studio-img zoomable"
+                data-caption="02 · 分组慢学模式：清晰提示本组集数、已学习天数与下一组开放时间，每集右上角记录真实完播次数"
+                loading="lazy"
+              />
+              <div class="floating-callout right-callout">
+                <span class="callout-dot mint"></span>
+                <div>
+                  <strong data-i18n="c1.rTitle">看满一半才记 1 次播放</strong>
+                  <p data-i18n="c1.rDesc">真实统计每集熟悉程度，快进跳过不虚增次数</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Scene 2: Fullscreen Player + Right Episode Drawer -->
+          <article class="cinema-card" data-index="2" data-pos="2" data-aura1="#34d399" data-aura2="#0ea5e9">
+            <div class="screen-bezel studio-bezel">
+              <img
+                src="./assets/03-player-episodes.png"
+                alt="无遮挡全屏播放与右侧看图选集抽屉"
+                class="cinema-studio-img zoomable"
+                data-caption="03 · 全屏播放与右侧选集：平时无顶栏遮挡画面；按菜单键或下方向键呼出带缩略图、时长与主题词的选集栏"
+                loading="lazy"
+              />
+            </div>
+          </article>
+
+          <!-- Scene 3: Listen & Find English Game -->
+          <article class="cinema-card" data-index="3" data-pos="3" data-aura1="#f59e0b" data-aura2="#6366f1">
+            <div class="screen-bezel studio-bezel">
+              <div class="floating-callout left-callout">
+                <span class="callout-dot gold"></span>
+                <div>
+                  <strong data-i18n="c3.lTitle">100 道原片剧照真题</strong>
+                  <p data-i18n="c3.lDesc">涵盖 Big Muzzy、WOW English 与古力小超人真实角色与台词</p>
+                </div>
+              </div>
+              <img
+                src="./assets/04-game-listen-find.png"
+                alt="Listen & Find 原片英语听音找图游戏"
+                class="cinema-studio-img zoomable"
+                data-caption="04 · 看完动画玩一局：听清晰慢速英语提问，在三张原片剧照中选出正确答案，答对播完语音自动进入下一题"
+                loading="lazy"
+              />
+            </div>
+          </article>
+
+          <!-- Scene 4: Warm Human-Voice Rest Screen -->
+          <article class="cinema-card" data-index="4" data-pos="-3" data-aura1="#fbbf24" data-aura2="#ec4899">
+            <div class="screen-bezel studio-bezel">
+              <img
+                src="./assets/09-rest-reminder.png"
+                alt="每日暖心真人女声休息提醒页"
+                class="cinema-studio-img zoomable"
+                data-caption="05 · 温柔收尾去休息：支持等当前这一集播完再停，31 句日常暖心女声每天换新一句，不识字也听得懂约定"
+                loading="lazy"
+              />
+            </div>
+          </article>
+
+          <!-- Scene 5: Baidu Netdisk Composite Showcase (Connected Library + Floating QR Auth Inset) -->
+          <article class="cinema-card" data-index="5" data-pos="-2" data-aura1="#38bdf8" data-aura2="#2dd4bf">
+            <div class="screen-bezel studio-bezel composite-stage">
+              <img
+                src="./assets/05-parent-baidu.png"
+                alt="百度网盘与本地 U 盘双源片库管理"
+                class="cinema-studio-img zoomable"
+                data-caption="06 · 百度网盘一键成册：免去反复拔插电脑拷 U 盘，支持 480P / 720P 顺滑点播与原画切换"
+                loading="lazy"
+              />
+              <div class="inset-floating-card">
+                <img
+                  src="./assets/06-baidu-qr-auth.png"
+                  alt="手机百度网盘扫码安全授权"
+                  class="zoomable"
+                  data-caption="手机扫一扫即可连接网盘，仅读取「我的应用数据／皮皮课堂」专属目录，严格隔离私人照片与文件"
+                  loading="lazy"
+                />
+                <span class="inset-tag" data-i18n="c5.insetTag">手机扫码即连 · 隐私目录隔离</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Scene 6: Parent Space Control (Interactive Switch: Time Limits <-> Learning Plan) -->
+          <article class="cinema-card" data-index="6" data-pos="-1" data-aura1="#e8c67a" data-aura2="#10b981">
+            <div class="screen-bezel studio-bezel">
+              <div class="card-floating-badge top-right" role="group" aria-label="切换家长空间面板">
+                <button type="button" class="mini-ui-toggle active" data-parent-shot="./assets/08-parent-time-control.png" data-parent-cap="07 · 家长时间守护：每日上限、单次上限、休息间隔与可用时段确认即自动保存，支持到点播完本集与临时加时" data-i18n="c6.modeTime">时长与加时</button>
+                <button type="button" class="mini-ui-toggle" data-parent-shot="./assets/07-parent-learning-plan.png" data-parent-cap="07 · 分组学习与复习设置：为任意系列设定每组集数与学习天数，或一键开启「今日复习」" data-i18n="c6.modePlan">学习计划排程</button>
+              </div>
+              <img
+                id="parentSwitchShot"
+                src="./assets/08-parent-time-control.png"
+                alt="家长空间时长与学习计划管理"
+                class="cinema-studio-img zoomable"
+                data-caption="07 · 家长时间守护：每日上限、单次上限、休息间隔与可用时段确认即自动保存，支持到点播完本集与临时加时"
+                loading="lazy"
+              />
+            </div>
+          </article>
         </div>
 
-        <div class="tv-frame">
-          <div class="tv-screen">
-            <img
-              id="heroScreenImg"
-              src="./assets/01-home-shelf.png"
-              alt="PiPi Kids 客厅电视界面预览"
-              class="zoomable"
-              data-lightbox-index="0"
-            />
-          </div>
-          <div class="tv-chin">
-            <span class="tv-brand-mark">PIPI KIDS · LIVING ROOM EDITION</span>
-          </div>
-        </div>
-        <div class="tv-stand" aria-hidden="true"></div>
+        <div id="cinemaReflection" class="cinema-floor-reflection" aria-hidden="true"></div>
+      </div>
 
-        <div class="remote-legend" aria-label="遥控器操作直觉">
-          <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> <em data-i18n="remote.move">移动暖金焦点</em></span>
-          <span><kbd>OK</kbd> <em data-i18n="remote.ok">打开 / 播放暂停</em></span>
-          <span><kbd>菜单</kbd> / <kbd>↓</kbd> <em data-i18n="remote.menu">呼出右侧选集</em></span>
-          <span><kbd>返回</kbd> <em data-i18n="remote.back">逐层安静退回</em></span>
+      <!-- Apple-Style Floating Cinema Control Dock + Story Caption -->
+      <div class="container cinema-footer">
+        <div class="cinema-control-dock">
+          <button id="reelPlayToggle" class="reel-play-btn" type="button" title="暂停/继续自动轮播" aria-label="暂停或继续自动轮播">
+            <span id="reelPlayIcon">❚❚</span>
+          </button>
+
+          <div class="reel-dots" role="tablist" aria-label="场景进度">
+            <button class="reel-dot active" data-dot="0" type="button" aria-label="场景 1"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="1" type="button" aria-label="场景 2"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="2" type="button" aria-label="场景 3"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="3" type="button" aria-label="场景 4"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="4" type="button" aria-label="场景 5"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="5" type="button" aria-label="场景 6"><span class="reel-fill"></span></button>
+            <button class="reel-dot" data-dot="6" type="button" aria-label="场景 7"><span class="reel-fill"></span></button>
+          </div>
+
+          <button id="theaterDimBtn" class="reel-dim-btn" type="button" title="模拟客厅关灯观影氛围">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span data-i18n="reel.dim">夜间氛围</span>
+          </button>
+
+          <button id="zoomCurrentBtn" class="reel-zoom-btn" type="button" title="放大查看当前电视画面">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            <span data-i18n="reel.zoom">全屏细看</span>
+          </button>
+        </div>
+
+        <div id="cinemaStoryBox" class="cinema-story">
+          <div class="story-step-badge" id="storyBadge">01 / 07 · 独立选片</div>
+          <h3 id="storyTitle">打开电视只有熟悉的动画，没有乱七八糟的推荐</h3>
+          <p id="storyDesc">深蓝绿低饱和底色配合单一暖金焦点框，不识字的小朋友也能看图自己选片。右上角静静记录每个系列的累计浸泡时长，绝不弹出任何会员充值或陌生短视频。</p>
+          <div id="storyChips" class="chip-group">
+            <span class="meta-chip">零广告零推荐流</span>
+            <span class="meta-chip">自动提取非黑场封面</span>
+            <span class="meta-chip">方向键 + OK 极简盲操</span>
+            <span class="meta-chip">支持 TXT 系列导览</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Full 8-Workflow Interactive Retina Gallery -->
-    <section id="gallery" class="section container">
-      <div class="section-header">
-        <span class="eyebrow" data-i18n="gallery.eyebrow">RETINA PRODUCT GALLERY</span>
-        <h2 class="section-title" data-i18n="gallery.title">八大核心界面，全链路 @2x 高清实拍</h2>
-        <p class="section-desc" data-i18n="gallery.desc">
-          从孩子每天打开的三卡书架、分组学习横幅、全屏选集抽屉，到家长 PIN 守护下的网盘同步与时间规则——点击切换标签或按键盘 ← / → 逐一浏览。
-        </p>
-      </div>
-
-      <div class="gallery-tabs" role="tablist" aria-label="产品界面画廊">
-        <button class="gallery-tab active" role="tab" aria-selected="true" data-slide="0" data-i18n="g.tab0">01 · 儿童纯净首页</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="1" data-i18n="g.tab1">02 · 分组学习剧集</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="2" data-i18n="g.tab2">03 · 全屏与右侧选集</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="3" data-i18n="g.tab3">04 · 英语听音识图</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="4" data-i18n="g.tab4">05 · 百度网盘片库</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="5" data-i18n="g.tab5">06 · 学习计划排程</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="6" data-i18n="g.tab6">07 · 防沉迷与加时</button>
-        <button class="gallery-tab" role="tab" aria-selected="false" data-slide="7" data-i18n="g.tab7">08 · 暖心语音休息页</button>
-      </div>
-
-      <div class="gallery-viewport">
-        <!-- Slide 0: Home -->
-        <article class="gallery-slide active" data-index="0">
-          <div class="slide-media">
-            <img src="./assets/01-home-shelf.png" alt="儿童纯净首页" class="zoomable" data-lightbox-index="0" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s0.tag">深蓝绿暖金定制视觉</span>
-            <h3 data-i18n="s0.title">一眼看懂的三卡书架，零弹窗零信息流</h3>
-            <p data-i18n="s0.desc">专为夜晚柔和灯光与远距离电视观看调校的深蓝绿底色（#203B3F）与暖金焦点环（#E8C67A），让 4 岁孩子拿起遥控器就能独立找到想看的内容。</p>
-            <ul class="slide-points">
-              <li data-i18n="s0.p1">封面右上角只读显示该系列真实累计播放时长，标题旁附带 TXT 系列导览与直达目录入口</li>
-              <li data-i18n="s0.p2">副标题行展示人工核对的分集主题词，并安静提供对应系列的 Game Test 英语小游戏按钮</li>
-              <li data-i18n="s0.p3">封面自动提取最近播放剧集的非黑场高清画面，超过 3 个系列时支持遥控器顺滑横向滚动</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 1: Library + Plan -->
-        <article class="gallery-slide" data-index="1">
-          <div class="slide-media">
-            <img src="./assets/02-library-plan.png" alt="分组学习剧集列表" class="zoomable" data-lightbox-index="1" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s1.tag">稳扎稳打的语言输入</span>
-            <h3 data-i18n="s1.title">固定顶栏 + 分组学习进度条 + 完播次数角标</h3>
-            <p data-i18n="s1.desc">开启学习计划后，剧集页只开放当前学习组，避免孩子一晚上走马观花刷完几十集而缺乏有效重复。</p>
-            <ul class="slide-points">
-              <li data-i18n="s1.p1">顶部暖金横幅清晰提示本组集数、已学习天数与下一组开放条件，返回与剩余时间固定不随列表滚走</li>
-              <li data-i18n="s1.p2">每集右上角独立统计播放次数（实际观看达本集时长一半以上才 +1，快进跳转不虚增）</li>
-              <li data-i18n="s1.p3">支持两行完整文件名与一行经音轨核对的主题词，自动记忆上次退出的子目录与焦点剧集</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 2: Player + Drawer -->
-        <article class="gallery-slide" data-index="2">
-          <div class="slide-media">
-            <img src="./assets/03-player-episodes.png" alt="全屏沉浸播放与右侧选集抽屉" class="zoomable" data-lightbox-index="2" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s2.tag">三层极简遥控器交互</span>
-            <h3 data-i18n="s2.title">无遮挡全屏画布，右侧真实缩略图选集抽屉</h3>
-            <p data-i18n="s2.desc">打开视频直接进入纯净全屏画面，无常驻顶栏或文件名遮挡。按 OK 键仅切换暂停与进度条，按菜单键（或下方向键）呼出选集。</p>
-            <ul class="slide-points">
-              <li data-i18n="s2.p1">右侧竖排选集同时呈现每集真实视频缩略图、时长、播放次数、标题与主题词，保留左侧画面对照</li>
-              <li data-i18n="s2.p2">支持「只听」纯音频熄屏伴听模式；百度网盘视频可在播放菜单切换流畅 480P、高清 720P 与原画</li>
-              <li data-i18n="s2.p3">切集不重置当日与单次计时预算；播完末集展示温和完成页，绝不留黑屏或自动跳往无关内容</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 3: Listen & Find Game -->
-        <article class="gallery-slide" data-index="3">
-          <div class="slide-media">
-            <img src="./assets/04-game-listen-find.png" alt="Listen & Find 原片级英语听音识图游戏" class="zoomable" data-lightbox-index="3" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s3.tag">原片台词与真实剧照</span>
-            <h3 data-i18n="s3.title">看过动画再玩一局：Listen &amp; Find 英语听音识图</h3>
-            <p data-i18n="s3.desc">告别脱离语境的通用卡通贴纸！所有题目与干扰项全部源自孩子刚看过的原片剧照与真实台词，用方向键和 OK 键即可轻松作答。</p>
-            <ul class="slide-points">
-              <li data-i18n="s3.p1">内置 Big Muzzy（3 套共 60 题，支持题组轮换与断点续答）、WOW English（20 题）、古力小超人（20 题）</li>
-              <li data-i18n="s3.p2">离线打包 0.85× 慢速清晰自然英语女声；答对播完语音自动进入下一题，无需再找“下一题”按钮</li>
-              <li data-i18n="s3.p3">答错亮起醒目红圈与 × 标记，明确播报 “You are wrong. This is …” 指出所选画面并引导重试</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 4: Baidu Netdisk -->
-        <article class="gallery-slide" data-index="4">
-          <div class="slide-media">
-            <img src="./assets/05-parent-baidu.png" alt="家长空间百度网盘与本地双源管理" class="zoomable" data-lightbox-index="4" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s4.tag">免频繁拔插 U 盘</span>
-            <h3 data-i18n="s4.title">本地 U 盘 + 百度网盘双源独立管理，一键成册</h3>
-            <p data-i18n="s4.desc">家长可在手机网盘整理好英文动画与绘本文件夹，电视端一键同步生成首页系列；本地 U 盘与云端片库互不干扰。</p>
-            <ul class="slide-points">
-              <li data-i18n="s4.p1">支持逐系列改名（直接调用电视系统中文输入法）、设置内容语言、首页屏蔽或删除误加入口</li>
-              <li data-i18n="s4.p2">「整理入口」支持批量清理旧范围目录或随时恢复已删除入口，所有观看进度、统计与原文件完整保留</li>
-              <li data-i18n="s4.p3">网盘转码若遇广告等待自动无缝回退原画直连，凭据经 Android Keystore 硬件级加密存储</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 5: Learning Plan Settings -->
-        <article class="gallery-slide" data-index="5">
-          <div class="slide-media">
-            <img src="./assets/07-parent-learning-plan.png" alt="家长空间学习计划与今日复习设置" class="zoomable" data-lightbox-index="6" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s5.tag">可定制的浸泡节奏</span>
-            <h3 data-i18n="s5.title">按末级目录定制「每组集数 × 学习天数」与今日复习</h3>
-            <p data-i18n="s5.desc">遵循儿童语言习得的“可理解性重复”原则，家长可为任意动画系列单独开启计划模式或保持自由观看。</p>
-            <ul class="slide-points">
-              <li data-i18n="s5.p1">默认每组 2–4 集、学习 3 天（1–10 自由可调），当天主动点播即计 1 个学习日，达标次日自动推进</li>
-              <li data-i18n="s5.p2">支持随时开启「今日复习」挑选已学过的任意一组巩固，当天只展示复习组，次日自动恢复原计划</li>
-              <li data-i18n="s5.p3">同一大系列下的不同季/子文件夹拥有各自独立的计划规则与进度记录</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 6: Time Control -->
-        <article class="gallery-slide" data-index="6">
-          <div class="slide-media">
-            <img src="./assets/08-parent-time-control.png" alt="防沉迷时间管理与到点播完本集" class="zoomable" data-lightbox-index="7" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s6.tag">守住约定又不惹哭闹</span>
-            <h3 data-i18n="s6.title">四维时长规则自动保存，支持「到点后播完本集」</h3>
-            <p data-i18n="s6.desc">告别突然黑屏引发的亲子对抗。家长用遥控器确认选项即静默保存并立即按当日已用时长重算，返回首页或重启绝不重置额度。</p>
-            <ul class="slide-points">
-              <li data-i18n="s6.p1">每日上限、单次上限、休息间隔、可用时段四重守护，覆盖本地视频、网盘点播与英语游戏</li>
-              <li data-i18n="s6.p2">开启「到点后播完本集」，到时若仍在看动画会温柔等这一集自然结束再进入休息页</li>
-              <li data-i18n="s6.p3">周末或特殊奖励日可用「今日临时加时」一键增加时长，不破坏日常固定规则</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Slide 7: Rest Screen -->
-        <article class="gallery-slide" data-index="7">
-          <div class="slide-media">
-            <img src="./assets/09-rest-reminder.png" alt="每日暖心学姐语音休息页" class="zoomable" data-lightbox-index="8" loading="lazy" />
-          </div>
-          <div class="slide-info">
-            <span class="slide-tag" data-i18n="s7.tag">离线自然人声陪伴</span>
-            <h3 data-i18n="s7.title">31 句每日轮换「暖心学姐」语音，温柔提醒看远方</h3>
-            <p data-i18n="s7.desc">不识字的小朋友也能听懂休息约定。到时自动停止播放并切入宁静的休息画面，用轻快亲切的自然女声朗读页面上的短句。</p>
-            <ul class="slide-points">
-              <li data-i18n="s7.p1">精选 31 句 15 字以内的生活化提醒，按本地日历每天换新一句，同一天内打开保持一致</li>
-              <li data-i18n="s7.p2">高音质语音随安装包离线内置，无需电视联网或安装系统 TTS 朗读引擎即可清晰发声</li>
-              <li data-i18n="s7.p3">清晰显示还需休息的分钟数，退出页面或进入家长管理时立即安静停止播报</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Six Core Capabilities Bento Grid -->
+    <!-- Asymmetric Bento Value Grid (Custom Vector Icons, Real Parenting Value) -->
     <section id="features" class="section container">
       <div class="section-header">
-        <span class="eyebrow" data-i18n="features.eyebrow">DESIGNED FOR REAL FAMILIES</span>
-        <h2 class="section-title" data-i18n="features.title">每一个细节，都经过真实客厅电视打磨</h2>
+        <span class="eyebrow-tag" data-i18n="features.eyebrow">THOUGHTFUL BY DESIGN</span>
+        <h2 class="section-title" data-i18n="features.title">解决客厅看电视最让人头疼的六件事</h2>
         <p class="section-desc" data-i18n="features.desc">
-          从老款 Android 5 电视到最新 85 寸 4K 旗舰大屏，兼顾孩子的独立探索欲与家长的秩序感。
+          不是把平板界面粗暴放大到电视上，而是围绕「遥控器手感、语言习得规律与亲子约定」从头设计。
         </p>
       </div>
 
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🛡️</div>
-          <h3 data-i18n="f1.title">100% 家长自控片源</h3>
-          <p data-i18n="f1.desc">应用本身不含任何在线课程广告、短视频流或算法推荐。首页出现什么动画、儿歌或 PDF 绘本，完全由家长选择的文件夹决定。</p>
-        </div>
+      <div class="bento-grid">
+        <article class="bento-card span-2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 data-i18n="f1.title">到点等这一集播完再停，告别“突然黑屏”的哭闹对抗</h3>
+          <p data-i18n="f1.desc">支持设定每日总额、单次上限、休息间隔与可看时段。开启「到点后播完本集」，时间到了也会温柔等当前故事自然讲完，再切入「暖心学姐」真人女声休息页（内置 31 句日常短句按天轮换）；周末表现好还能一键「今日临时加时」，既守住原则又不伤感情。</p>
+        </article>
 
-        <div class="feature-card">
-          <div class="feature-icon">☁️</div>
-          <h3 data-i18n="f2.title">百度网盘 + 多路 U 盘</h3>
-          <p data-i18n="f2.desc">支持配置最多 16 个本地扫描路径（父子目录自动合并去重），同时支持手机扫码挂载百度网盘「皮皮课堂」专属目录在线点播。</p>
-        </div>
+        <article class="bento-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 data-i18n="f2.title">100% 家长把关的纯净书架</h3>
+          <p data-i18n="f2.desc">应用本身不内置任何商业影视推销或算法流。屏幕上出现的每一部动画、儿歌与 PDF 绘本，全部来自你亲自放进文件夹的放心内容。</p>
+        </article>
 
-        <div class="feature-card">
-          <div class="feature-icon">📅</div>
-          <h3 data-i18n="f3.title">分组精学与间隔复习</h3>
-          <p data-i18n="f3.desc">支持按子目录设定每组集数与学习天数，稳步推进不贪多；家长可随时指定已学分组开启「今日复习」，第二天自动回到原进度。</p>
-        </div>
+        <article class="bento-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <h3 data-i18n="f3.title">分组慢看 + 今日复习</h3>
+          <p data-i18n="f3.desc">支持设定「每组看几集 × 连续看几天」达标后再解锁新剧集，也能随时挑一组旧内容开启「今日复习」，让语言启蒙真正沉淀下来。</p>
+        </article>
 
-        <div class="feature-card">
-          <div class="feature-icon">🎯</div>
-          <h3 data-i18n="f4.title">100 题原片级英语游戏</h3>
-          <p data-i18n="f4.desc">Big Muzzy 60 题 + WOW 20 题 + 古力 20 题，全部基于原片核对截图与真实句型，支持家长设置看满 0–5 遍后自动解锁。</p>
-        </div>
+        <article class="bento-card span-2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          </div>
+          <h3 data-i18n="f4.title">U 盘即插即看 + 百度网盘扫码直连，不用反复拔盘拷贝</h3>
+          <p data-i18n="f4.desc">插入 U 盘自动按文件夹整理成系列；平时在手机网盘存好的英文动画和绘本，电视端扫一扫即可直接挂载点播（支持流畅 480P、高清 720P 与原画切换，且仅访问「皮皮课堂」专属目录，绝不触碰网盘私人照片与文档）。</p>
+        </article>
 
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <h3 data-i18n="f5.title">真实播放统计与次数</h3>
-          <p data-i18n="f5.desc">精确剔除暂停、缓冲、后台与快进拖拽，汇总所有英语视频真实浸泡总时长与分系列时长，支持单独清零且不影响续播记录。</p>
-        </div>
+        <article class="bento-card span-2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          </div>
+          <h3 data-i18n="f5.title">刚看过的动画角色，转身变成英语听音小游戏</h3>
+          <p data-i18n="f5.desc">围绕 Big Muzzy（60 题）、WOW English（20 题）与古力小超人（20 题）原片台词与真实剧照打造的 Listen &amp; Find 互动问答。离线清晰慢速女声提问，用遥控器左右键选图即可作答；家长还能设置“看满几遍才解锁游戏”，激励孩子专心看懂原片。</p>
+        </article>
 
-        <div class="feature-card">
-          <div class="feature-icon">📺</div>
-          <h3 data-i18n="f6.title">主流国产电视深度适配</h3>
-          <p data-i18n="f6.desc">深度兼容海信 VIDAA（含实体 HOME 键守护与待机唤醒直达）、小米电视解码兼容及 Android 5.0+ 旧版 WebView 与 HTTPS 证书。</p>
-        </div>
+        <article class="bento-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3 data-i18n="f6.title">不掺水分的英语浸泡统计</h3>
+          <p data-i18n="f6.desc">自动剔除暂停、缓冲、退后台与快进跳转，真实累计全部英语视频的观看总时长与单集熟悉次数，成长轨迹心中有数。</p>
+        </article>
       </div>
     </section>
 
-    <!-- Comparison Table -->
+    <!-- Comparison Matrix -->
     <section id="compare" class="section container">
       <div class="section-header">
-        <span class="eyebrow" data-i18n="compare.eyebrow">WHY PIPI KIDS</span>
-        <h2 class="section-title" data-i18n="compare.title">为什么不直接用电视自带播放器或少儿频道？</h2>
+        <span class="eyebrow-tag" data-i18n="compare.eyebrow">WHY FAMILIES SWITCH</span>
+        <h2 class="section-title" data-i18n="compare.title">为什么不直接用电视自带少儿频道或文件管理器？</h2>
       </div>
 
       <div class="table-wrap">
         <table class="compare-table">
           <thead>
             <tr>
-              <th data-i18n="c.col0">家庭核心关切</th>
-              <th class="highlight-col">PiPi Kids v1.0.30</th>
-              <th data-i18n="c.col2">智能电视少儿频道 / 视频 App</th>
-              <th data-i18n="c.col3">电视自带文件管理器播 U 盘</th>
+              <th data-i18n="c.col0">日常使用痛点</th>
+              <th class="highlight-col">PiPi Kids 纯净桌面</th>
+              <th data-i18n="c.col2">电视自带少儿模式 / 视频平台</th>
+              <th data-i18n="c.col3">电视文件管理器直接播 U 盘</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td data-i18n="c.r1">无广告、无算法推荐诱导</td>
-              <td class="highlight-col yes" data-i18n="c.r1a">✓ 纯净零广告，仅展示家长选定内容</td>
-              <td class="no" data-i18n="c.r1b">✕ 充斥会员弹窗、IP 玩具与连播推荐</td>
-              <td class="partial" data-i18n="c.r1c">△ 无广告，但易误触进入系统其他入口</td>
+              <td data-i18n="c.r1">开机注意力与内容纯净度</td>
+              <td class="highlight-col yes" data-i18n="c.r1a">✓ 零广告零推销，只出现家长挑好的片源</td>
+              <td class="no" data-i18n="c.r1b">✕ 会员弹窗密集，极易滑向无关娱乐动画</td>
+              <td class="partial" data-i18n="c.r1c">△ 无广告，但容易误按退回系统复杂桌面</td>
             </tr>
             <tr>
-              <td data-i18n="c.r2">低龄儿童独立遥控器盲操</td>
-              <td class="highlight-col yes" data-i18n="c.r2a">✓ 16:9 大封面 + 暖金单焦点环</td>
-              <td class="partial" data-i18n="c.r2b">△ 层级繁杂，焦点易跳入付费专区</td>
-              <td class="no" data-i18n="c.r2c">✕ 纯密集文件列表，不识字无法挑选</td>
+              <td data-i18n="c.r2">低龄不识字宝宝能否自己用</td>
+              <td class="highlight-col yes" data-i18n="c.r2a">✓ 大画幅剧照封面 + 清晰单焦点框</td>
+              <td class="partial" data-i18n="c.r2b">△ 入口繁杂，按错键常跳进付费页求助大人</td>
+              <td class="no" data-i18n="c.r2c">✕ 全是密密麻麻的文件名，必须大人代劳</td>
             </tr>
             <tr>
-              <td data-i18n="c.r3">百度网盘扫码直连免拷盘</td>
-              <td class="highlight-col yes" data-i18n="c.r3a">✓ 手机扫码选目录，480P/720P/原画点播</td>
-              <td class="no" data-i18n="c.r3b">✕ 不支持自有网盘启蒙资源</td>
-              <td class="no" data-i18n="c.r3c">✕ 每次加新片都需拔插电脑拷贝</td>
+              <td data-i18n="c.r3">更新片源方不方便</td>
+              <td class="highlight-col yes" data-i18n="c.r3a">✓ 手机百度网盘扫码直连 + 多 U 盘自动合并</td>
+              <td class="no" data-i18n="c.r3b">✕ 无法播放家里囤积的原版启蒙资源</td>
+              <td class="no" data-i18n="c.r3c">✕ 每次换片都要拔下 U 盘去电脑拷贝</td>
             </tr>
             <tr>
-              <td data-i18n="c.r4">分组学习计划与完播计数</td>
-              <td class="highlight-col yes" data-i18n="c.r4a">✓ 按组解锁 + 今日复习 + 单集次数角标</td>
-              <td class="no" data-i18n="c.r4b">✕ 顺着剧集无限连播</td>
-              <td class="no" data-i18n="c.r4c">✕ 无跨目录续播与科学排程</td>
+              <td data-i18n="c.r4">能不能控制学习节奏不贪多</td>
+              <td class="highlight-col yes" data-i18n="c.r4a">✓ 按组解锁新集 + 一键今日复习 + 次数统计</td>
+              <td class="no" data-i18n="c.r4b">✕ 默认一集接一集无限连播</td>
+              <td class="no" data-i18n="c.r4c">✕ 无断点记忆与分组排程能力</td>
             </tr>
             <tr>
-              <td data-i18n="c.r5">原片配套英语互动小游戏</td>
-              <td class="highlight-col yes" data-i18n="c.r5a">✓ 内置 Muzzy / WOW / 古力原片听音识图</td>
-              <td class="no" data-i18n="c.r5b">✕ 无针对家庭自备资源的配套练习</td>
-              <td class="no" data-i18n="c.r5c">✕ 仅能单纯播放文件</td>
+              <td data-i18n="c.r5">看完动画有没有趣味互动巩固</td>
+              <td class="highlight-col yes" data-i18n="c.r5a">✓ 内置原片角色听音找图游戏 + 纯音频伴听</td>
+              <td class="no" data-i18n="c.r5b">✕ 无配套互动</td>
+              <td class="no" data-i18n="c.r5c">✕ 仅能单纯播放视频</td>
             </tr>
             <tr>
-              <td data-i18n="c.r6">到点播完本集 + 真人语音休息</td>
-              <td class="highlight-col yes" data-i18n="c.r6a">✓ 温和收尾不哭闹，31 句离线女声轮换</td>
-              <td class="partial" data-i18n="c.r6b">△ 多为到点硬切断或简单密码锁</td>
-              <td class="no" data-i18n="c.r6c">✕ 完全没有观看时长与时段管控</td>
+              <td data-i18n="c.r6">到时间关电视会不会大哭大闹</td>
+              <td class="highlight-col yes" data-i18n="c.r6a">✓ 可等本集播完再停 + 真人暖心女声温柔提醒</td>
+              <td class="partial" data-i18n="c.r6b">△ 多为生硬锁屏切断，容易引发对抗</td>
+              <td class="no" data-i18n="c.r6c">✕ 没有任何时长与时段守护</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- Installation, Activation & Cloud Guide (Featuring Screenshots 09 & 10) -->
+    <!-- Reassuring 3-Step Setup & Download Section -->
     <section id="install" class="section container">
       <div class="section-header">
-        <span class="eyebrow" data-i18n="install.eyebrow">GET STARTED IN 3 MINUTES</span>
-        <h2 class="section-title" data-i18n="install.title">三步装进客厅电视，即刻开启安心陪伴</h2>
+        <span class="eyebrow-tag" data-i18n="install.eyebrow">SIMPLE 3-MINUTE SETUP</span>
+        <h2 class="section-title" data-i18n="install.title">三步装进家里电视，今晚就能开始用</h2>
         <p class="section-desc" data-i18n="install.desc">
-          内测试用与正式买断共用同一个官方签名安装包，覆盖升级自动保留全部观看进度、学习计划与家长设置。
+          兼容海信、小米、TCL、创维、索尼与主流安卓机顶盒，几年前的老款 Android 5 电视同样流畅运行。
         </p>
       </div>
 
-      <!-- Download Card -->
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-header">
+            <span class="step-badge">STEP 01</span>
+            <h3 data-i18n="st1.title">U 盘装入电视</h3>
+          </div>
+          <p data-i18n="st1.desc">下载下方电视安装包拷入 U 盘，插上电视即可完成安装（海信电视在通用设置开启「商场模式」后可直接安装；旧版本直接覆盖安装会自动保留全部进度）。</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-header">
+            <span class="step-badge">STEP 02</span>
+            <h3 data-i18n="st2.title">输入激活码绑定本机</h3>
+          </div>
+          <p data-i18n="st2.desc">首次打开连一下网，用遥控器输入 8 位激活码即可进入（支持 <strong>30 天完整试用</strong> 与 <strong>一次买断长期使用</strong>；激活后拔掉网线也能纯离线使用长达 90 天）。</p>
+          <button type="button" class="step-preview-link" data-open-shot="./assets/10-tv-activation.png" data-open-cap="首次启动输入 8 位数字激活码界面（遥控器方向键即可轻松输入）" data-i18n="st2.preview">查看电视激活界面 →</button>
+        </article>
+
+        <article class="step-card">
+          <div class="step-header">
+            <span class="step-badge">STEP 03</span>
+            <h3 data-i18n="st3.title">接入片源，放心交给孩子</h3>
+          </div>
+          <p data-i18n="st3.desc">插上存有动画与绘本的 U 盘，或在「家长空间」用手机扫码连接百度网盘文件夹，设定好你的 4 位家长密码与每日观看时长，大功告成。</p>
+          <button type="button" class="step-preview-link" data-open-shot="./assets/06-baidu-qr-auth.png" data-open-cap="手机扫码授权连接百度网盘（仅读取「皮皮课堂」专属目录）" data-i18n="st3.preview">查看网盘扫码界面 →</button>
+        </article>
+      </div>
+
+      <!-- Clean Download Banner -->
       <div class="download-banner">
         <div class="download-main">
-          <div class="download-badges">
-            <span class="badge-gold">PiPi Kids v1.0.30 正式版</span>
-            <span class="badge-outline">Android 5.0+ (API 21+)</span>
-            <span class="badge-outline">51.7 MB</span>
-          </div>
-          <h3 data-i18n="dl.title">下载官方正式签名电视安装包</h3>
-          <p data-i18n="dl.desc">
-            将 <code>PIPI-KIDS-1.0.30-release.apk</code> 拷入 U 盘插入电视即可安装（海信电视开启「商场模式」后可直接从 U 盘安装；若电视隐藏设置页需要鼠标操作，也可在安卓手机安装配套的蓝牙遥控助手）。
-          </p>
-          <div class="sha-row">
-            <span class="sha-label">APK SHA-256:</span>
-            <code id="apkSha">06f2a0871becd4925774c2cdd5cfd4d133a3a3db8ae067effff82878a5cd22bb</code>
-            <button type="button" class="copy-btn" data-copy="06f2a0871becd4925774c2cdd5cfd4d133a3a3db8ae067effff82878a5cd22bb" data-i18n="dl.copySha">复制校验值</button>
+          <h3 data-i18n="dl.title">获取 PiPi Kids 电视端正式版</h3>
+          <p data-i18n="dl.desc">试用与正式买断共用同一个官方签名安装包。支持海信电视待机唤醒直达与实体主页键守护，随时可从家长空间一键切回电视原生桌面。</p>
+          <div class="download-meta">
+            <span data-i18n="dl.m1">当前版本：v1.0.30 正式版</span>
+            <span class="dot">·</span>
+            <span data-i18n="dl.m2">系统要求：Android 5.0 及以上</span>
+            <span class="dot">·</span>
+            <span data-i18n="dl.m3">文件大小：51.7 MB</span>
+            <span class="dot">·</span>
+            <button type="button" class="copy-btn-inline" data-copy="06f2a0871becd4925774c2cdd5cfd4d133a3a3db8ae067effff82878a5cd22bb" data-i18n="dl.copySha">复制安装包 SHA-256 校验码</button>
           </div>
         </div>
         <div class="download-actions">
-          <a id="mainApkDownloadBtn" href="https://github.com/dengbiao/pipi-kids/releases/download/v1.0.30/PIPI-KIDS-1.0.30-release.apk" class="btn btn-lg btn-primary">
-            <span>⬇️</span>
+          <a href="https://github.com/dengbiao/pipi-kids/releases/download/v1.0.30/PIPI-KIDS-1.0.30-release.apk" class="btn btn-lg btn-primary">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span data-i18n="dl.primaryBtn">下载电视版 APK (v1.0.30)</span>
           </a>
-          <span class="download-note" data-i18n="dl.note">首次打开需联网输入 8 位激活码绑定本台电视</span>
         </div>
-      </div>
-
-      <!-- Two Visual Setup Cards (Screenshots 10 & 06) -->
-      <div class="setup-showcase-grid">
-        <article class="setup-card">
-          <div class="setup-shot">
-            <img src="./assets/10-tv-activation.png" alt="电视首次启动输入 8 位激活码界面" class="zoomable" data-lightbox-index="9" loading="lazy" />
-          </div>
-          <div class="setup-body">
-            <span class="step-num">STEP 01 · 电视激活与离线授权</span>
-            <h3 data-i18n="step1.title">遥控器输入 8 位激活码，支持长期离线使用</h3>
-            <p data-i18n="step1.desc">
-              首次打开 PiPi Kids 时连接网络，用电视遥控器方向键在屏幕大键盘输入 8 位数字即可完成本机绑定。<strong>内测码</strong>默认享 30 天完整功能体验；<strong>买断授权</strong>一次付费，每次联网自动静默续期 90 天离线凭证，拔掉网线纯插 U 盘同样畅行无阻。换新电视可联系管理员一键换机补发。
-            </p>
-          </div>
-        </article>
-
-        <article class="setup-card">
-          <div class="setup-shot">
-            <img src="./assets/06-baidu-qr-auth.png" alt="手机扫码授权连接百度网盘界面" class="zoomable" data-lightbox-index="5" loading="lazy" />
-          </div>
-          <div class="setup-body">
-            <span class="step-num">STEP 02 · 接入 U 盘或扫码绑定网盘</span>
-            <h3 data-i18n="step2.title">手机扫一扫连接网盘，安全隔离隐私目录</h3>
-            <p data-i18n="step2.desc">
-              插入 U 盘会自动扫描一级目录生成系列；使用网盘时，进入「家长空间 → 内容入口 → 百度网盘」，用手机百度网盘 App 扫码授权，仅读取 <code>/我的应用数据/皮皮课堂</code> 专属文件夹内的启蒙资源，绝不触碰网盘其他私人照片与文档。首次进入家长空间由家长自行设定 4 位数字 PIN。
-            </p>
-          </div>
-        </article>
       </div>
     </section>
 
     <!-- Parent FAQ -->
     <section id="faq" class="section container">
       <div class="section-header">
-        <span class="eyebrow">PARENT FAQ</span>
-        <h2 class="section-title" data-i18n="faq.title">家长常见问题解答</h2>
+        <span class="eyebrow-tag">PARENT FAQ</span>
+        <h2 class="section-title" data-i18n="faq.title">家长最关心的几个问题</h2>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary data-i18n="faq.q1">PiPi Kids 安装后自带动画片或绘本资源吗？</summary>
-          <p data-i18n="faq.a1">不包含任何商业在线课程或影视片库（仅内置三张静态示例图供首次预览界面）。所有视频、儿歌音频、图片与 PDF 绘本均由家长通过 U 盘、电视本地存储或百度网盘自行放入，确保孩子看到的每一分钟内容都经过您的亲自把关。</p>
+          <summary data-i18n="faq.q1">安装之后里面自带动画片吗？</summary>
+          <p data-i18n="faq.a1">不自带商业影视片库（仅保留三张静态插画供首次熟悉界面）。所有动画视频、英语儿歌、图片和 PDF 绘本都由家长通过 U 盘或百度网盘自行放入——这样你永远100%清楚孩子在看什么，绝不会被平台塞入任何杂乱内容。</p>
         </details>
 
         <details class="faq-item">
-          <summary data-i18n="faq.q2">家里是几年前的老款安卓电视或海信、小米电视，能流畅使用吗？</summary>
-          <p data-i18n="faq.a2">完全可以。安装包最低兼容至 Android 5.0（API 21），专门针对老版本电视 WebView 做了语法与弹性布局降级兼容，并内置公开 HTTPS 根证书解决旧电视联网激活与网盘授权问题；在海信 VIDAA（如 85E5N-PRO）与小米电视上均已完成实机播放与按键验证。</p>
+          <summary data-i18n="faq.q2">平时不想让家里电视连 Wi-Fi，激活后断网只插 U 盘能用吗？</summary>
+          <p data-i18n="faq.a2">完全可以。只需第一次打开时连一下手机热点或 Wi-Fi 完成激活绑定，之后拔掉网线也能全程离线使用（买断授权每次联网自动顺延 90 天离线期）。连休息页的 31 句真人女声和 100 道英语游戏配音都已内置在安装包里，断网照常发声。</p>
         </details>
 
         <details class="faq-item">
-          <summary data-i18n="faq.q3">平时不想让电视联网，激活之后断网只插 U 盘能用吗？</summary>
-          <p data-i18n="faq.a3">可以！首次联网输入 8 位激活码核销后，内测期间可全程离线使用至试用期满，买断版每次验证后可纯离线使用长达 90 天。包括 31 句暖心学姐休息提示音与 100 道英语听音识图游戏语音全部随 APK 离线打包，断网状态下依然完整可用。</p>
+          <summary data-i18n="faq.q3">在应用里屏蔽或删除入口，会把 U 盘和网盘里的原视频删掉吗？</summary>
+          <p data-i18n="faq.a3">绝对不会。PiPi Kids 对 U 盘、电视存储和百度网盘全程采用「只读」设计，没有任何修改或删除原文件的权限。你在家长空间点击「屏蔽」或「删除」，只是不在桌面上展示这张卡片，原文件和历史统计都完好保留，随时能在「整理入口」里一键恢复。</p>
         </details>
 
         <details class="faq-item">
-          <summary data-i18n="faq.q4">应用会修改或误删我 U 盘和百度网盘里的原视频文件吗？</summary>
-          <p data-i18n="faq.a4">绝不会。PiPi Kids 对本地存储、U 盘与百度网盘始终遵循严格的只读原则，缩略图与目录缓存仅保存在应用私有空间。即使在家长空间点击「屏蔽」或「删除入口」，也只是从桌面列表隐藏该卡片，原媒体文件与历史观看统计均完好无损，随时可在「整理入口」中一键恢复。</p>
+          <summary data-i18n="faq.q4">家里老人或大人平时还要看普通电视节目，切换麻烦吗？</summary>
+          <p data-i18n="faq.a4">一点也不麻烦。家长输入 4 位密码进入「家长空间」，点击右上角电视图标即可一键回到电视原本的系统桌面；平时给孩子看时再打开 PiPi Kids（海信等机型还支持待机唤醒直接进入孩子桌面，防止开机先看到系统广告）。</p>
         </details>
 
         <details class="faq-item">
-          <summary data-i18n="faq.q5">遇到电视无法播放某个视频或加载异常时怎么反馈？</summary>
-          <p data-i18n="faq.a5">1.0.30 正式版内置隐私安全的故障诊断上报功能。若遇启动超时或个别编码视频报错，家长可在提示页或「家长空间 → 设置 → 故障诊断」点击发送诊断并获取反馈编号——诊断仅包含版本号、机型与解码器状态，绝不上传任何家庭文件名、路径、网盘链接或观看记录。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary data-i18n="faq.q6">后续升级新版本，或者家里换了新电视怎么办？</summary>
-          <p data-i18n="faq.a6">同设备直接覆盖安装新版 APK，所有家长 PIN、时长规则、学习计划进度、完播次数与激活状态均自动无缝保留。如果更换了新电视，只需提供原购买记录或激活码联系管理员点击「换机补发」，即可免费获得新电视的绑定激活码。</p>
+          <summary data-i18n="faq.q5">以后家里换新电视了，买断的授权还能继续用吗？</summary>
+          <p data-i18n="faq.a5">可以免费换绑。换新电视时只需凭原购买记录或旧激活码联系管理员点击「换机补发」，即可获得全新的 8 位激活码在新电视上继续使用。</p>
         </details>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="./assets/logo.png" alt="PiPi Kids" class="brand-logo" />
-        <p data-i18n="footer.tagline">给好奇心留一点安静的时间，给屏幕之外留一点温暖的陪伴。</p>
+        <span data-i18n="footer.tagline">给好奇心留一点安静的时间，给屏幕之外留一点温暖的陪伴。</span>
       </div>
       <div class="footer-links">
-        <a href="#gallery" data-i18n="nav.gallery">实机画廊</a>
-        <a href="#features" data-i18n="nav.features">核心体验</a>
-        <a href="#install" data-i18n="nav.install">安装与激活</a>
-        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        <a href="#gallery" data-i18n="nav.gallery">场景体验</a>
+        <a href="#features" data-i18n="nav.features">核心设计</a>
+        <a href="#install" data-i18n="nav.install">安装指南</a>
+        <a href="#faq" data-i18n="nav.faq">家长问答</a>
       </div>
-      <p class="footer-copy" data-i18n="footer.copy">PiPi Kids v1.0.30 · 隐私优先 · 本地与私有云只读设计 · 零第三方广告追踪 SDK</p>
+      <p class="footer-copy" data-i18n="footer.copy">PiPi Kids v1.0.30 · 零广告追踪 · 原文件只读保护 · 专为家庭客厅大屏打造</p>
     </div>
   </footer>
 
-  <!-- Full-Screen @2x Retina Lightbox -->
-  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="高清大图预览">
-    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="关闭预览">✕</button>
-    <button id="lightboxPrev" class="lightbox-nav prev" type="button" aria-label="上一张">‹</button>
-    <figure class="lightbox-figure">
+  <!-- Full-Resolution Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="画面细节预览">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="关闭">✕</button>
+    <div class="lightbox-body">
       <img id="lightboxImg" src="" alt="" />
-      <figcaption id="lightboxCaption"></figcaption>
-    </figure>
-    <button id="lightboxNext" class="lightbox-nav next" type="button" aria-label="下一张">›</button>
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
   </div>
 
-  <div id="copyToast" class="copy-toast" role="status" aria-live="polite">已复制到剪贴板</div>
-
+  <div id="copyToast" class="copy-toast" role="status" aria-live="polite">已复制校验码</div>
   <script src="./app.js"></script>
 </body>
 </html>
